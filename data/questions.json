@@ -1,0 +1,65 @@
+[
+  {
+    "question": "what is full form of  css?",
+    "answers": [
+      {
+        "text": "coping style sheet",
+        "correct": false
+      },
+      {
+        "text": "cascading style sheets",
+        "correct": true
+      },
+      {
+        "text": "cascading sheet style",
+        "correct": false
+      },
+      {
+        "text": "cascading stamp style",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "what is html??",
+    "answers": [
+      {
+        "text": "hyper text markup language",
+        "correct": true
+      },
+      {
+        "text": "hyper text mark languague",
+        "correct": false
+      },
+      {
+        "text": "hyper type mark langugage",
+        "correct": false
+      },
+      {
+        "text": "high text markup language",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "what is captial of france?",
+    "answers": [
+      {
+        "text": "paris",
+        "correct": true
+      },
+      {
+        "text": "andra pradesh",
+        "correct": false
+      },
+      {
+        "text": "jammu",
+        "correct": false
+      },
+      {
+        "text": "srilanka",
+        "correct": false
+      }
+    ]
+  }
+]

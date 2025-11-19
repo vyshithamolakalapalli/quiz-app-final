@@ -1,0 +1,351 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* ================= BODY ================= */
+body {
+  background: linear-gradient(135deg, #001e4d, #004aad);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.6s ease, color 0.6s ease;
+}
+
+/* ================= NAVIGATION BAR ================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  z-index: 1000;
+}
+
+.logo {
+  color: #00c2ff;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-right a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-right a:hover,
+.nav-right a.active {
+  color: #00ffb0;
+  text-shadow: 0 0 10px #00ffb0;
+}
+
+.toggle-mode {
+  background: #00c2ff;
+  color: #000;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.toggle-mode:hover {
+  background: #0099cc;
+  transform: scale(1.05);
+}
+
+.logout-btn {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #d93636;
+  transform: scale(1.05);
+}
+
+/* ================= SHARED CARD STYLE ================= */
+.app {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 90%;
+  max-width: 600px;
+  margin-top: 120px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  animation: fadeIn 1s ease forwards;
+  transform: translateY(20px);
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.app h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00c2ff, #00ffb0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+/* ================= QUIZ PAGE ================= */
+.quiz {
+  padding: 20px 0;
+}
+
+.quiz h2 {
+  font-size: 20px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: rgba(255, 255, 255, 0.9);
+  color: #222;
+  font-weight: 500;
+  width: 100%;
+  border: none;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.btn:hover {
+  background: #00c2ff;
+  color: #fff;
+  transform: scale(1.03);
+  box-shadow: 0 0 15px rgba(0, 194, 255, 0.3);
+}
+
+#next-btn {
+  background: linear-gradient(90deg, #00c2ff, #007bff);
+  color: #fff;
+  font-weight: 600;
+  width: 200px;
+  padding: 12px;
+  margin: 25px auto 0;
+  display: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 20px rgba(0, 194, 255, 0.3);
+}
+
+#next-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #00aaff, #00c2ff);
+}
+
+button[style*="background: green"] {
+  background: #4caf50 !important;
+  color: #fff !important;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.6);
+}
+
+button[style*="background: red"] {
+  background: #f44336 !important;
+  color: #fff !important;
+  box-shadow: 0 0 10px rgba(244, 67, 54, 0.6);
+}
+
+/* ================= AUTH FORMS (LOGIN & REGISTER) ================= */
+.auth-card {
+  max-width: 420px;
+  text-align: left;
+}
+
+.auth-card h1 {
+  text-align: center;
+  background: linear-gradient(90deg, #00c2ff, #00ffb0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.auth-card .subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  color: #eee;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input::placeholder {
+  color: #ccc;
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 10px #00c2ff;
+  border: 1px solid #00c2ff;
+}
+
+.auth-card button {
+  background: linear-gradient(90deg, #00c2ff, #007bff);
+  color: #fff;
+  border: none;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-card button:hover {
+  background: linear-gradient(90deg, #00aaff, #00c2ff);
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(0, 194, 255, 0.4);
+}
+
+.switch-text {
+  text-align: center;
+  font-size: 14px;
+  color: #ccc;
+  margin-top: 15px;
+}
+
+.switch-text a {
+  color: #00c2ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.switch-text a:hover {
+  color: #00ffb0;
+  text-shadow: 0 0 10px #00ffb0;
+}
+
+/* ================= DARK MODE ================= */
+body.dark {
+  background: linear-gradient(135deg, #0b0b0b, #242424);
+  color: #eee;
+}
+
+body.dark .app {
+  background: rgba(34, 34, 34, 0.85);
+}
+
+body.dark .btn {
+  background: #444;
+  color: #fff;
+}
+
+body.dark #next-btn {
+  background: linear-gradient(90deg, #00ffb0, #00c2ff);
+}
+
+body.dark .toggle-mode {
+  background: #00ffb0;
+  color: #000;
+}
+
+body.dark label {
+  color: #ccc;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 15px 20px;
+    gap: 10px;
+  }
+
+  .nav-right {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .app {
+    margin-top: 160px;
+    padding: 25px;
+  }
+
+  .auth-card {
+    padding: 30px 25px;
+  }
+
+  #next-btn {
+    width: 160px;
+  }
+}
+
+

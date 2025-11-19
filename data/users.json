@@ -1,0 +1,52 @@
+[
+  {
+    "username": "admin",
+    "password": "123",
+    "role": "admin"
+  },
+  {
+    "username": "user1",
+    "password": "1234",
+    "role": "user"
+  },
+  {
+    "username": "user21",
+    "password": "123",
+    "role": "user"
+  },
+  {
+    "username": "amrutha",
+    "password": "123",
+    "role": "user"
+  },
+  {
+    "username": "92400120095",
+    "password": "anu",
+    "role": "user"
+  },
+  {
+    "username": "nethra",
+    "password": "123",
+    "role": "user"
+  },
+  {
+    "username": "bhavya",
+    "password": "123",
+    "role": "user"
+  },
+  {
+    "username": "vyshitha",
+    "password": "8",
+    "role": "user"
+  },
+  {
+    "username": "bhavya ",
+    "password": "123",
+    "role": "user"
+  },
+  {
+    "username": "vyshitha.m",
+    "password": "123",
+    "role": "user"
+  }
+]
